@@ -1,0 +1,52 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Editors
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Large raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated datasets
+data/interim/*
+data/processed/*
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Temporary downloads
+*.part
+
+# Additional environment files
+.env.*
+!.env.example
+
+# Third-party literature source content
+reports/literature_abstracts.csv
+reports/literature_crossref_candidates.json

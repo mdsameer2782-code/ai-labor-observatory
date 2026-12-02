@@ -1,0 +1,121 @@
+occupation_code,occupation_title_general,occupation_title_incoming,dataset
+11-2031,Public Relations Managers,Public Relations and Fundraising Managers,language_modeling_exposure_score
+11-9031,"Education Administrators, Preschool and Child Care Center/Program","Education Administrators, Preschool and Childcare Center/Program",language_modeling_exposure_score
+11-9041,Engineering Managers,Architectural and Engineering Managers,language_modeling_exposure_score
+11-9061,Funeral Directors,Funeral Service Managers,language_modeling_exposure_score
+13-1021,"Purchasing Agents and Buyers, Farm Products","Buyers and Purchasing Agents, Farm Products",language_modeling_exposure_score
+13-1041,"Compliance Officers, Except Agriculture, Construction, Health and Safety, and Transportation",Compliance Officers,language_modeling_exposure_score
+13-1071,"Employment, Recruitment, and Placement Specialists",Human Resources Specialists,language_modeling_exposure_score
+13-1121,Meeting and Convention Planners,"Meeting, Convention, and Event Planners",language_modeling_exposure_score
+13-2071,Loan Counselors,Credit Counselors,language_modeling_exposure_score
+13-2081,"Tax Examiners, Collectors, and Revenue Agents","Tax Examiners and Collectors, and Revenue Agents",language_modeling_exposure_score
+21-1012,"Educational, Vocational, and School Counselors","Educational, Guidance, School, and Vocational Counselors",language_modeling_exposure_score
+21-1022,Medical and Public Health Social Workers,Healthcare Social Workers,language_modeling_exposure_score
+25-2022,"Middle School Teachers, Except Special and Vocational Education","Middle School Teachers, Except Special and Career/Technical Education",language_modeling_exposure_score
+25-2023,"Vocational Education Teachers, Middle School","Career/Technical Education Teachers, Middle School",language_modeling_exposure_score
+25-2031,"Secondary School Teachers, Except Special and Vocational Education","Secondary School Teachers, Except Special and Career/Technical Education",language_modeling_exposure_score
+25-2032,"Vocational Education Teachers, Secondary School","Career/Technical Education Teachers, Secondary School",language_modeling_exposure_score
+25-3011,"Adult Literacy, Remedial Education, and GED Teachers and Instructors",Adult Basic and Secondary Education and Literacy Teachers and Instructors,language_modeling_exposure_score
+25-9011,Audio-Visual Collections Specialists,Audio-Visual and Multimedia Collections Specialists,language_modeling_exposure_score
+27-1014,Multi-Media Artists and Animators,Multimedia Artists and Animators,language_modeling_exposure_score
+29-2034,Radiologic Technologists and Technicians,Radiologic Technologists,language_modeling_exposure_score
+31-2011,Occupational Therapist Assistants,Occupational Therapy Assistants,language_modeling_exposure_score
+31-2012,Occupational Therapist Aides,Occupational Therapy Aides,language_modeling_exposure_score
+33-1011,First-Line Supervisors/Managers of Correctional Officers,First-Line Supervisors of Correctional Officers,language_modeling_exposure_score
+33-1012,First-Line Supervisors/Managers of Police and Detectives,First-Line Supervisors of Police and Detectives,language_modeling_exposure_score
+33-1021,First-Line Supervisors/Managers of Fire Fighting and Prevention Workers,First-Line Supervisors of Fire Fighting and Prevention Workers,language_modeling_exposure_score
+33-2011,Fire Fighters,Firefighters,language_modeling_exposure_score
+35-1012,First-Line Supervisors/Managers of Food Preparation and Serving Workers,First-Line Supervisors of Food Preparation and Serving Workers,language_modeling_exposure_score
+37-1011,First-Line Supervisors/Managers of Housekeeping and Janitorial Workers,First-Line Supervisors of Housekeeping and Janitorial Workers,language_modeling_exposure_score
+37-1012,"First-Line Supervisors/Managers of Landscaping, Lawn Service, and Groundskeeping Workers","First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",language_modeling_exposure_score
+39-1012,Slot Key Persons,Slot Supervisors,language_modeling_exposure_score
+39-1021,First-Line Supervisors/Managers of Personal Service Workers,First-Line Supervisors of Personal Service Workers,language_modeling_exposure_score
+39-5094,Skin Care Specialists,Skincare Specialists,language_modeling_exposure_score
+39-9011,Child Care Workers,Childcare Workers,language_modeling_exposure_score
+39-9021,Personal and Home Care Aides,Personal Care Aides,language_modeling_exposure_score
+41-1011,First-Line Supervisors/Managers of Retail Sales Workers,First-Line Supervisors of Retail Sales Workers,language_modeling_exposure_score
+41-1012,First-Line Supervisors/Managers of Non-Retail Sales Workers,First-Line Supervisors of Non-Retail Sales Workers,language_modeling_exposure_score
+43-1011,First-Line Supervisors/Managers of Office and Administrative Support Workers,First-Line Supervisors of Office and Administrative Support Workers,language_modeling_exposure_score
+43-3021,Billing and Posting Clerks and Machine Operators,Billing and Posting Clerks,language_modeling_exposure_score
+43-6011,Executive Secretaries and Administrative Assistants,Executive Secretaries and Executive Administrative Assistants,language_modeling_exposure_score
+43-6014,"Secretaries, Except Legal, Medical, and Executive","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",language_modeling_exposure_score
+45-1011,"First-Line Supervisors/Managers of Farming, Fishing, and Forestry Workers","First-Line Supervisors of Farming, Fishing, and Forestry Workers",language_modeling_exposure_score
+45-2093,"Farmworkers, Farm and Ranch Animals","Farmworkers, Farm, Ranch, and Aquacultural Animals",language_modeling_exposure_score
+47-1011,First-Line Supervisors/Managers of Construction Trades and Extraction Workers,First-Line Supervisors of Construction Trades and Extraction Workers,language_modeling_exposure_score
+49-1011,"First-Line Supervisors/Managers of Mechanics, Installers, and Repairers","First-Line Supervisors of Mechanics, Installers, and Repairers",language_modeling_exposure_score
+49-2021,Radio Mechanics,"Radio, Cellular, and Tower Equipment Installers and Repairers",language_modeling_exposure_score
+49-3041,Farm Equipment Mechanics,Farm Equipment Mechanics and Service Technicians,language_modeling_exposure_score
+49-3051,Motorboat Mechanics,Motorboat Mechanics and Service Technicians,language_modeling_exposure_score
+51-1011,First-Line Supervisors/Managers of Production and Operating Workers,First-Line Supervisors of Production and Operating Workers,language_modeling_exposure_score
+51-2093,"Timing Device Assemblers, Adjusters, and Calibrators",Timing Device Assemblers and Adjusters,language_modeling_exposure_score
+51-4012,Numerical Tool and Process Control Programmers,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",language_modeling_exposure_score
+51-4192,"Lay-Out Workers, Metal and Plastic","Layout Workers, Metal and Plastic",language_modeling_exposure_score
+51-8031,Water and Liquid Waste Treatment Plant and System Operators,Water and Wastewater Treatment Plant and System Operators,language_modeling_exposure_score
+51-9191,Cementing and Gluing Machine Operators and Tenders,Adhesive Bonding Machine Operators and Tenders,language_modeling_exposure_score
+53-1021,"First-Line Supervisors/Managers of Helpers, Laborers, and Material Movers, Hand","First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",language_modeling_exposure_score
+53-1031,First-Line Supervisors/Managers of Transportation and Material-Moving Machine and Vehicle Operators,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,language_modeling_exposure_score
+53-3022,"Bus Drivers, School","Bus Drivers, School or Special Client",language_modeling_exposure_score
+53-3032,"Truck Drivers, Heavy and Tractor-Trailer",Heavy and Tractor-Trailer Truck Drivers,language_modeling_exposure_score
+53-3033,"Truck Drivers, Light or Delivery Services",Light Truck or Delivery Services Drivers,language_modeling_exposure_score
+53-6031,Service Station Attendants,Automotive and Watercraft Service Attendants,language_modeling_exposure_score
+53-7111,Shuttle Car Operators,Mine Shuttle Car Operators,language_modeling_exposure_score
+11-2031,Public Relations Managers,Public Relations and Fundraising Managers,image_generation_exposure_score
+11-9031,"Education Administrators, Preschool and Child Care Center/Program","Education Administrators, Preschool and Childcare Center/Program",image_generation_exposure_score
+11-9041,Engineering Managers,Architectural and Engineering Managers,image_generation_exposure_score
+11-9061,Funeral Directors,Funeral Service Managers,image_generation_exposure_score
+13-1021,"Purchasing Agents and Buyers, Farm Products","Buyers and Purchasing Agents, Farm Products",image_generation_exposure_score
+13-1041,"Compliance Officers, Except Agriculture, Construction, Health and Safety, and Transportation",Compliance Officers,image_generation_exposure_score
+13-1071,"Employment, Recruitment, and Placement Specialists",Human Resources Specialists,image_generation_exposure_score
+13-1121,Meeting and Convention Planners,"Meeting, Convention, and Event Planners",image_generation_exposure_score
+13-2071,Loan Counselors,Credit Counselors,image_generation_exposure_score
+13-2081,"Tax Examiners, Collectors, and Revenue Agents","Tax Examiners and Collectors, and Revenue Agents",image_generation_exposure_score
+21-1012,"Educational, Vocational, and School Counselors","Educational, Guidance, School, and Vocational Counselors",image_generation_exposure_score
+21-1022,Medical and Public Health Social Workers,Healthcare Social Workers,image_generation_exposure_score
+25-2022,"Middle School Teachers, Except Special and Vocational Education","Middle School Teachers, Except Special and Career/Technical Education",image_generation_exposure_score
+25-2023,"Vocational Education Teachers, Middle School","Career/Technical Education Teachers, Middle School",image_generation_exposure_score
+25-2031,"Secondary School Teachers, Except Special and Vocational Education","Secondary School Teachers, Except Special and Career/Technical Education",image_generation_exposure_score
+25-2032,"Vocational Education Teachers, Secondary School","Career/Technical Education Teachers, Secondary School",image_generation_exposure_score
+25-3011,"Adult Literacy, Remedial Education, and GED Teachers and Instructors",Adult Basic and Secondary Education and Literacy Teachers and Instructors,image_generation_exposure_score
+25-9011,Audio-Visual Collections Specialists,Audio-Visual and Multimedia Collections Specialists,image_generation_exposure_score
+27-1014,Multi-Media Artists and Animators,Multimedia Artists and Animators,image_generation_exposure_score
+29-2034,Radiologic Technologists and Technicians,Radiologic Technologists,image_generation_exposure_score
+31-2011,Occupational Therapist Assistants,Occupational Therapy Assistants,image_generation_exposure_score
+31-2012,Occupational Therapist Aides,Occupational Therapy Aides,image_generation_exposure_score
+33-1011,First-Line Supervisors/Managers of Correctional Officers,First-Line Supervisors of Correctional Officers,image_generation_exposure_score
+33-1012,First-Line Supervisors/Managers of Police and Detectives,First-Line Supervisors of Police and Detectives,image_generation_exposure_score
+33-1021,First-Line Supervisors/Managers of Fire Fighting and Prevention Workers,First-Line Supervisors of Fire Fighting and Prevention Workers,image_generation_exposure_score
+33-2011,Fire Fighters,Firefighters,image_generation_exposure_score
+35-1012,First-Line Supervisors/Managers of Food Preparation and Serving Workers,First-Line Supervisors of Food Preparation and Serving Workers,image_generation_exposure_score
+37-1011,First-Line Supervisors/Managers of Housekeeping and Janitorial Workers,First-Line Supervisors of Housekeeping and Janitorial Workers,image_generation_exposure_score
+37-1012,"First-Line Supervisors/Managers of Landscaping, Lawn Service, and Groundskeeping Workers","First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",image_generation_exposure_score
+39-1012,Slot Key Persons,Slot Supervisors,image_generation_exposure_score
+39-1021,First-Line Supervisors/Managers of Personal Service Workers,First-Line Supervisors of Personal Service Workers,image_generation_exposure_score
+39-5094,Skin Care Specialists,Skincare Specialists,image_generation_exposure_score
+39-9011,Child Care Workers,Childcare Workers,image_generation_exposure_score
+39-9021,Personal and Home Care Aides,Personal Care Aides,image_generation_exposure_score
+41-1011,First-Line Supervisors/Managers of Retail Sales Workers,First-Line Supervisors of Retail Sales Workers,image_generation_exposure_score
+41-1012,First-Line Supervisors/Managers of Non-Retail Sales Workers,First-Line Supervisors of Non-Retail Sales Workers,image_generation_exposure_score
+43-1011,First-Line Supervisors/Managers of Office and Administrative Support Workers,First-Line Supervisors of Office and Administrative Support Workers,image_generation_exposure_score
+43-3021,Billing and Posting Clerks and Machine Operators,Billing and Posting Clerks,image_generation_exposure_score
+43-6011,Executive Secretaries and Administrative Assistants,Executive Secretaries and Executive Administrative Assistants,image_generation_exposure_score
+43-6014,"Secretaries, Except Legal, Medical, and Executive","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",image_generation_exposure_score
+45-1011,"First-Line Supervisors/Managers of Farming, Fishing, and Forestry Workers","First-Line Supervisors of Farming, Fishing, and Forestry Workers",image_generation_exposure_score
+45-2093,"Farmworkers, Farm and Ranch Animals","Farmworkers, Farm, Ranch, and Aquacultural Animals",image_generation_exposure_score
+47-1011,First-Line Supervisors/Managers of Construction Trades and Extraction Workers,First-Line Supervisors of Construction Trades and Extraction Workers,image_generation_exposure_score
+49-1011,"First-Line Supervisors/Managers of Mechanics, Installers, and Repairers","First-Line Supervisors of Mechanics, Installers, and Repairers",image_generation_exposure_score
+49-2021,Radio Mechanics,"Radio, Cellular, and Tower Equipment Installers and Repairers",image_generation_exposure_score
+49-3041,Farm Equipment Mechanics,Farm Equipment Mechanics and Service Technicians,image_generation_exposure_score
+49-3051,Motorboat Mechanics,Motorboat Mechanics and Service Technicians,image_generation_exposure_score
+51-1011,First-Line Supervisors/Managers of Production and Operating Workers,First-Line Supervisors of Production and Operating Workers,image_generation_exposure_score
+51-2093,"Timing Device Assemblers, Adjusters, and Calibrators",Timing Device Assemblers and Adjusters,image_generation_exposure_score
+51-4012,Numerical Tool and Process Control Programmers,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",image_generation_exposure_score
+51-4192,"Lay-Out Workers, Metal and Plastic","Layout Workers, Metal and Plastic",image_generation_exposure_score
+51-8031,Water and Liquid Waste Treatment Plant and System Operators,Water and Wastewater Treatment Plant and System Operators,image_generation_exposure_score
+51-9191,Cementing and Gluing Machine Operators and Tenders,Adhesive Bonding Machine Operators and Tenders,image_generation_exposure_score
+53-1021,"First-Line Supervisors/Managers of Helpers, Laborers, and Material Movers, Hand","First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",image_generation_exposure_score
+53-1031,First-Line Supervisors/Managers of Transportation and Material-Moving Machine and Vehicle Operators,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,image_generation_exposure_score
+53-3022,"Bus Drivers, School","Bus Drivers, School or Special Client",image_generation_exposure_score
+53-3032,"Truck Drivers, Heavy and Tractor-Trailer",Heavy and Tractor-Trailer Truck Drivers,image_generation_exposure_score
+53-3033,"Truck Drivers, Light or Delivery Services",Light Truck or Delivery Services Drivers,image_generation_exposure_score
+53-6031,Service Station Attendants,Automotive and Watercraft Service Attendants,image_generation_exposure_score
+53-7111,Shuttle Car Operators,Mine Shuttle Car Operators,image_generation_exposure_score

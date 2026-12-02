@@ -1,0 +1,21 @@
+chart_id,source_file,png_path,svg_path,interpretation_note
+01_exposure_correlations,statistical_correlations.csv,png/01_exposure_correlations.png,svg/01_exposure_correlations.svg,2014-2025 occupational growth. Associations are not causal.
+02_exposure_quartile_growth,statistical_exposure_quartiles.csv,png/02_exposure_quartile_growth.png,svg/02_exposure_quartile_growth.svg,"Unadjusted occupational averages, not employment-weighted estimates."
+03_high_low_exposure,statistical_group_comparisons.csv,png/03_high_low_exposure.png,svg/03_high_low_exposure.svg,Unadjusted Q4-Q1 differences with confidence intervals.
+04_econometric_employment,econometric_regression_results.csv,png/04_econometric_employment.png,svg/04_econometric_employment.svg,HC3 confidence intervals; adjusted models remain observational.
+05_econometric_real_median_wage,econometric_regression_results.csv,png/05_econometric_real_median_wage.png,svg/05_econometric_real_median_wage.svg,HC3 confidence intervals; adjusted models remain observational.
+06_panel_trend,panel_regression_results.csv,png/06_panel_trend.png,svg/06_panel_trend.svg,Occupation and year fixed effects. Not a causal treatment effect.
+07_panel_post2022,panel_regression_results.csv,png/07_panel_post2022.png,svg/07_panel_post2022.svg,Occupation and year fixed effects. Not a causal treatment effect.
+08_resilience_evidence,resilience_feature_results.csv,png/08_resilience_evidence.png,svg/08_resilience_evidence.svg,Contemporary O*NET features; exploratory associations only.
+09_resilience_inference,resilience_feature_results.csv,png/09_resilience_inference.png,svg/09_resilience_inference.svg,Statistical significance is sensitive to covariance estimation.
+10_employment_mape,strict_temporal_metrics.csv,png/10_employment_mape.png,svg/10_employment_mape.svg,Strict retrospective evaluation; lower errors are better.
+11_employment_rmse,strict_temporal_metrics.csv,png/11_employment_rmse.png,svg/11_employment_rmse.svg,Strict retrospective evaluation; lower errors are better.
+12_wage_forecast_accuracy,strict_temporal_metrics.csv,png/12_wage_forecast_accuracy.png,svg/12_wage_forecast_accuracy.svg,The naive wage model was selected; no improvement over itself is claimed.
+13_brier_skill,probability_benchmark_metrics.csv,png/13_brier_skill.png,svg/13_brier_skill.svg,Positive values indicate improvement over the historical frequency benchmark.
+14_probability_calibration,forecast_calibration.csv,png/14_probability_calibration.png,svg/14_probability_calibration.svg,"Each point represents a separate event, horizon and probability bin."
+15_prediction_interval_coverage,probabilistic_forecast_metrics.csv,png/15_prediction_interval_coverage.png,svg/15_prediction_interval_coverage.svg,Nominal interval coverage is not consistently achieved.
+16_employment_scenarios,economic_scenario_summary.csv,png/16_employment_scenarios.png,svg/16_employment_scenarios.svg,"Conditional scenarios covering 571 selected occupations, not the entire US economy."
+17_scenario_impacts_2030,economic_scenario_summary.csv,png/17_scenario_impacts_2030.png,svg/17_scenario_impacts_2030.svg,"Illustrative assumptions, not probability-weighted forecasts."
+18_scenario_exposure_quartiles,economic_scenario_quartiles.csv,png/18_scenario_exposure_quartiles.png,svg/18_scenario_exposure_quartiles.svg,Exposure percentiles determine illustrative scenario intensity.
+19_sensitivity_distribution,economic_sensitivity_results.csv,png/19_sensitivity_distribution.png,svg/19_sensitivity_distribution.svg,The parameter grid is not a probability distribution.
+20_sensitivity_heatmap,economic_sensitivity_results.csv,png/20_sensitivity_heatmap.png,svg/20_sensitivity_heatmap.svg,Median across tested productivity and displacement assumptions.

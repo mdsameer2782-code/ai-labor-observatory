@@ -1,0 +1,4 @@
+,ai_exposure_score,language_modeling_exposure_score,image_generation_exposure_score
+ai_exposure_score,1.0,0.9797387728685811,0.8583474590910586
+language_modeling_exposure_score,0.9797387728685811,1.0,0.7480712036290821
+image_generation_exposure_score,0.8583474590910586,0.7480712036290821,1.0

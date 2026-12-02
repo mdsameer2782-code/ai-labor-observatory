@@ -1,0 +1,3 @@
+occupation_code,occupation_titles,years_available,first_year,last_year,missing_years,title_count,title_changed,complete_coverage,requires_review
+11-1031,Legislators,4,2021,2024,2025,1,False,False,True
+29-1024,Prosthodontists,4,2021,2025,2022,1,False,False,True

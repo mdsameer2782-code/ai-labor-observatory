@@ -1,0 +1,4 @@
+indicator,source_url,source_file,sha256
+SL.UEM.TOTL.ZS,https://api.worldbank.org/v2/country/USA;IND;GBR;DEU/indicator/SL.UEM.TOTL.ZS?format=json&date=2014%3A2025&per_page=1000,SL.UEM.TOTL.ZS.json,b18056ac4b5fe185674709d1276a0c631f850733f8f0accdb55d72ca4dd13248
+SL.UEM.1524.ZS,https://api.worldbank.org/v2/country/USA;IND;GBR;DEU/indicator/SL.UEM.1524.ZS?format=json&date=2014%3A2025&per_page=1000,SL.UEM.1524.ZS.json,ecea9c2c137fb8d9ce28b65febc17028e01efff93c8251b64fb3fa5cd706084e
+SL.EMP.TOTL.SP.ZS,https://api.worldbank.org/v2/country/USA;IND;GBR;DEU/indicator/SL.EMP.TOTL.SP.ZS?format=json&date=2014%3A2025&per_page=1000,SL.EMP.TOTL.SP.ZS.json,d03b3cc0da80573d7600c30a3c5fcb50d972886beccf1b5c97ef532da94672d0

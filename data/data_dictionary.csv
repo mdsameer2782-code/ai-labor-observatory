@@ -1,0 +1,19 @@
+
+variable_name,data_type,description,unit
+occupation_code,string,Standard occupational classification identifier,Code
+occupation_title,string,Official occupational title,Text
+year,integer,Observation year,Year
+employment,integer,Estimated occupational employment,Workers
+annual_mean_wage,float,Mean annual occupational wage,USD
+annual_median_wage,float,Median annual occupational wage,USD
+real_wage,float,Inflation adjusted annual wage,Constant USD
+employment_growth,float,Annual employment growth,Percentage
+wage_growth,float,Annual wage growth,Percentage
+ai_exposure_score,float,Occupational AI exposure measure,Source-specific
+education_level,string,Typical entry education requirement,Category
+projected_employment,integer,Forecast occupational employment,Workers
+actual_employment,integer,Observed occupational employment,Workers
+forecast_error,float,Predicted employment minus actual employment,Workers
+forecast_probability,float,Probability of a defined event,0-1
+actual_outcome,integer,Resolved binary forecast outcome,0 or 1
+source_id,string,Identifier linking to source registry,Code

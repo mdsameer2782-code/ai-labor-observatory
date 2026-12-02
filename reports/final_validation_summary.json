@@ -1,0 +1,14 @@
+{
+  "python_version": "3.11.0",
+  "operating_system": "Windows",
+  "required_files": 47,
+  "files_passed": 47,
+  "integrity_checks": 16,
+  "integrity_checks_passed": 16,
+  "publication_pages": {
+    "Research report": 20,
+    "Policy brief": 2,
+    "Technical methodology": 11
+  },
+  "status": "PASS"
+}

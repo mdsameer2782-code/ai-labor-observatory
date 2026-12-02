@@ -1,0 +1,8 @@
+column,marker,count
+annual_mean_wage_raw,*,26
+annual_median_wage_raw,#,61
+annual_median_wage_raw,*,26
+hourly_mean_wage_raw,*,295
+hourly_median_wage_raw,*,295
+hourly_median_wage_raw,#,61
+mean_wage_prse_raw,*,1

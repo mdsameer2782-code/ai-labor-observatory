@@ -1,0 +1,10 @@
+file,rows,columns,column_names
+Occupation Data.xlsx,1016,3,O*NET-SOC Code|Title|Description
+Task Statements.xlsx,18797,8,O*NET-SOC Code|Title|Task ID|Task|Task Type|Incumbents Responding|Date|Domain Source
+Abilities.xlsx,92976,15,O*NET-SOC Code|Title|Element ID|Element Name|Scale ID|Scale Name|Data Value|N|Standard Error|Lower CI Bound|Upper CI Bound|Recommend Suppress|Not Relevant|Date|Domain Source
+Work Activities.xlsx,73308,15,O*NET-SOC Code|Title|Element ID|Element Name|Scale ID|Scale Name|Data Value|N|Standard Error|Lower CI Bound|Upper CI Bound|Recommend Suppress|Not Relevant|Date|Domain Source
+"Education, Training, and Experience.xlsx",37125,15,O*NET-SOC Code|Title|Element ID|Element Name|Scale ID|Scale Name|Category|Data Value|N|Standard Error|Lower CI Bound|Upper CI Bound|Recommend Suppress|Date|Domain Source
+Work Context.xlsx,297676,16,O*NET-SOC Code|Title|Element ID|Element Name|Scale ID|Scale Name|Category|Data Value|N|Standard Error|Lower CI Bound|Upper CI Bound|Recommend Suppress|Not Relevant|Date|Domain Source
+Knowledge.xlsx,59004,15,O*NET-SOC Code|Title|Element ID|Element Name|Scale ID|Scale Name|Data Value|N|Standard Error|Lower CI Bound|Upper CI Bound|Recommend Suppress|Not Relevant|Date|Domain Source
+Job Zones.xlsx,923,5,O*NET-SOC Code|Title|Job Zone|Date|Domain Source
+Skills.xlsx,62580,15,O*NET-SOC Code|Title|Element ID|Element Name|Scale ID|Scale Name|Data Value|N|Standard Error|Lower CI Bound|Upper CI Bound|Recommend Suppress|Not Relevant|Date|Domain Source

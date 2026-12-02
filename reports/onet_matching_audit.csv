@@ -1,0 +1,572 @@
+occupation_code,occupation_title,onet_occupation_title,onet_title_match
+11-1011,Chief Executives,Chief Executives,True
+11-1021,General and Operations Managers,General and Operations Managers,True
+11-2011,Advertising and Promotions Managers,Advertising and Promotions Managers,True
+11-2021,Marketing Managers,Marketing Managers,True
+11-2022,Sales Managers,Sales Managers,True
+11-3021,Computer and Information Systems Managers,Computer and Information Systems Managers,True
+11-3031,Financial Managers,Financial Managers,True
+11-3051,Industrial Production Managers,Industrial Production Managers,True
+11-3061,Purchasing Managers,Purchasing Managers,True
+11-3071,"Transportation, Storage, and Distribution Managers","Transportation, Storage, and Distribution Managers",True
+11-3111,Compensation and Benefits Managers,Compensation and Benefits Managers,True
+11-3121,Human Resources Managers,Human Resources Managers,True
+11-3131,Training and Development Managers,Training and Development Managers,True
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers","Farmers, Ranchers, and Other Agricultural Managers",True
+11-9021,Construction Managers,Construction Managers,True
+11-9033,"Education Administrators, Postsecondary","Education Administrators, Postsecondary",True
+11-9039,"Education Administrators, All Other","Education Administrators, All Other",True
+11-9051,Food Service Managers,Food Service Managers,True
+11-9081,Lodging Managers,Lodging Managers,True
+11-9111,Medical and Health Services Managers,Medical and Health Services Managers,True
+11-9121,Natural Sciences Managers,Natural Sciences Managers,True
+11-9131,Postmasters and Mail Superintendents,Postmasters and Mail Superintendents,True
+11-9141,"Property, Real Estate, and Community Association Managers","Property, Real Estate, and Community Association Managers",True
+11-9151,Social and Community Service Managers,Social and Community Service Managers,True
+11-9161,Emergency Management Directors,Emergency Management Directors,True
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes","Agents and Business Managers of Artists, Performers, and Athletes",True
+13-1031,"Claims Adjusters, Examiners, and Investigators","Claims Adjusters, Examiners, and Investigators",True
+13-1032,"Insurance Appraisers, Auto Damage","Insurance Appraisers, Auto Damage",True
+13-1051,Cost Estimators,Cost Estimators,True
+13-1074,Farm Labor Contractors,Farm Labor Contractors,True
+13-1075,Labor Relations Specialists,Labor Relations Specialists,True
+13-1081,Logisticians,Logisticians,True
+13-1111,Management Analysts,Management Analysts,True
+13-1131,Fundraisers,Fundraisers,True
+13-1141,"Compensation, Benefits, and Job Analysis Specialists","Compensation, Benefits, and Job Analysis Specialists",True
+13-1151,Training and Development Specialists,Training and Development Specialists,True
+13-1161,Market Research Analysts and Marketing Specialists,Market Research Analysts and Marketing Specialists,True
+13-2011,Accountants and Auditors,Accountants and Auditors,True
+13-2031,Budget Analysts,Budget Analysts,True
+13-2041,Credit Analysts,Credit Analysts,True
+13-2052,Personal Financial Advisors,Personal Financial Advisors,True
+13-2053,Insurance Underwriters,Insurance Underwriters,True
+13-2061,Financial Examiners,Financial Examiners,True
+13-2072,Loan Officers,Loan Officers,True
+13-2082,Tax Preparers,Tax Preparers,True
+15-2011,Actuaries,Actuaries,True
+15-2021,Mathematicians,Mathematicians,True
+15-2031,Operations Research Analysts,Operations Research Analysts,True
+15-2041,Statisticians,Statisticians,True
+17-1011,"Architects, Except Landscape and Naval","Architects, Except Landscape and Naval",True
+17-1012,Landscape Architects,Landscape Architects,True
+17-1021,Cartographers and Photogrammetrists,Cartographers and Photogrammetrists,True
+17-1022,Surveyors,Surveyors,True
+17-2011,Aerospace Engineers,Aerospace Engineers,True
+17-2021,Agricultural Engineers,Agricultural Engineers,True
+17-2041,Chemical Engineers,Chemical Engineers,True
+17-2051,Civil Engineers,Civil Engineers,True
+17-2061,Computer Hardware Engineers,Computer Hardware Engineers,True
+17-2071,Electrical Engineers,Electrical Engineers,True
+17-2072,"Electronics Engineers, Except Computer","Electronics Engineers, Except Computer",True
+17-2081,Environmental Engineers,Environmental Engineers,True
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors","Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",True
+17-2112,Industrial Engineers,Industrial Engineers,True
+17-2121,Marine Engineers and Naval Architects,Marine Engineers and Naval Architects,True
+17-2131,Materials Engineers,Materials Engineers,True
+17-2141,Mechanical Engineers,Mechanical Engineers,True
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers","Mining and Geological Engineers, Including Mining Safety Engineers",True
+17-2161,Nuclear Engineers,Nuclear Engineers,True
+17-2171,Petroleum Engineers,Petroleum Engineers,True
+17-2199,"Engineers, All Other","Engineers, All Other",True
+17-3011,Architectural and Civil Drafters,Architectural and Civil Drafters,True
+17-3012,Electrical and Electronics Drafters,Electrical and Electronics Drafters,True
+17-3013,Mechanical Drafters,Mechanical Drafters,True
+17-3031,Surveying and Mapping Technicians,Surveying and Mapping Technicians,True
+19-1011,Animal Scientists,Animal Scientists,True
+19-1012,Food Scientists and Technologists,Food Scientists and Technologists,True
+19-1013,Soil and Plant Scientists,Soil and Plant Scientists,True
+19-1021,Biochemists and Biophysicists,Biochemists and Biophysicists,True
+19-1022,Microbiologists,Microbiologists,True
+19-1023,Zoologists and Wildlife Biologists,Zoologists and Wildlife Biologists,True
+19-1029,"Biological Scientists, All Other","Biological Scientists, All Other",True
+19-1031,Conservation Scientists,Conservation Scientists,True
+19-1032,Foresters,Foresters,True
+19-1041,Epidemiologists,Epidemiologists,True
+19-1042,"Medical Scientists, Except Epidemiologists","Medical Scientists, Except Epidemiologists",True
+19-2011,Astronomers,Astronomers,True
+19-2012,Physicists,Physicists,True
+19-2021,Atmospheric and Space Scientists,Atmospheric and Space Scientists,True
+19-2031,Chemists,Chemists,True
+19-2032,Materials Scientists,Materials Scientists,True
+19-2041,"Environmental Scientists and Specialists, Including Health","Environmental Scientists and Specialists, Including Health",True
+19-2042,"Geoscientists, Except Hydrologists and Geographers","Geoscientists, Except Hydrologists and Geographers",True
+19-2043,Hydrologists,Hydrologists,True
+19-2099,"Physical Scientists, All Other","Physical Scientists, All Other",True
+19-3011,Economists,Economists,True
+19-3022,Survey Researchers,Survey Researchers,True
+19-3032,Industrial-Organizational Psychologists,Industrial-Organizational Psychologists,True
+19-3039,"Psychologists, All Other","Psychologists, All Other",True
+19-3041,Sociologists,Sociologists,True
+19-3051,Urban and Regional Planners,Urban and Regional Planners,True
+19-3091,Anthropologists and Archeologists,Anthropologists and Archeologists,True
+19-3092,Geographers,Geographers,True
+19-3093,Historians,Historians,True
+19-3094,Political Scientists,Political Scientists,True
+19-3099,"Social Scientists and Related Workers, All Other","Social Scientists and Related Workers, All Other",True
+19-4021,Biological Technicians,Biological Technicians,True
+19-4031,Chemical Technicians,Chemical Technicians,True
+19-4051,Nuclear Technicians,Nuclear Technicians,True
+19-4061,Social Science Research Assistants,Social Science Research Assistants,True
+19-4092,Forensic Science Technicians,Forensic Science Technicians,True
+21-1013,Marriage and Family Therapists,Marriage and Family Therapists,True
+21-1015,Rehabilitation Counselors,Rehabilitation Counselors,True
+21-1021,"Child, Family, and School Social Workers","Child, Family, and School Social Workers",True
+21-1023,Mental Health and Substance Abuse Social Workers,Mental Health and Substance Abuse Social Workers,True
+21-1092,Probation Officers and Correctional Treatment Specialists,Probation Officers and Correctional Treatment Specialists,True
+21-1093,Social and Human Service Assistants,Social and Human Service Assistants,True
+21-1094,Community Health Workers,Community Health Workers,True
+21-2011,Clergy,Clergy,True
+21-2021,"Directors, Religious Activities and Education","Directors, Religious Activities and Education",True
+23-1011,Lawyers,Lawyers,True
+23-1012,Judicial Law Clerks,Judicial Law Clerks,True
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers","Administrative Law Judges, Adjudicators, and Hearing Officers",True
+23-1022,"Arbitrators, Mediators, and Conciliators","Arbitrators, Mediators, and Conciliators",True
+23-1023,"Judges, Magistrate Judges, and Magistrates","Judges, Magistrate Judges, and Magistrates",True
+23-2011,Paralegals and Legal Assistants,Paralegals and Legal Assistants,True
+23-2093,"Title Examiners, Abstractors, and Searchers","Title Examiners, Abstractors, and Searchers",True
+25-1011,"Business Teachers, Postsecondary","Business Teachers, Postsecondary",True
+25-1021,"Computer Science Teachers, Postsecondary","Computer Science Teachers, Postsecondary",True
+25-1022,"Mathematical Science Teachers, Postsecondary","Mathematical Science Teachers, Postsecondary",True
+25-1031,"Architecture Teachers, Postsecondary","Architecture Teachers, Postsecondary",True
+25-1032,"Engineering Teachers, Postsecondary","Engineering Teachers, Postsecondary",True
+25-1041,"Agricultural Sciences Teachers, Postsecondary","Agricultural Sciences Teachers, Postsecondary",True
+25-1042,"Biological Science Teachers, Postsecondary","Biological Science Teachers, Postsecondary",True
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary","Forestry and Conservation Science Teachers, Postsecondary",True
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary","Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",True
+25-1052,"Chemistry Teachers, Postsecondary","Chemistry Teachers, Postsecondary",True
+25-1053,"Environmental Science Teachers, Postsecondary","Environmental Science Teachers, Postsecondary",True
+25-1054,"Physics Teachers, Postsecondary","Physics Teachers, Postsecondary",True
+25-1061,"Anthropology and Archeology Teachers, Postsecondary","Anthropology and Archeology Teachers, Postsecondary",True
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary","Area, Ethnic, and Cultural Studies Teachers, Postsecondary",True
+25-1063,"Economics Teachers, Postsecondary","Economics Teachers, Postsecondary",True
+25-1064,"Geography Teachers, Postsecondary","Geography Teachers, Postsecondary",True
+25-1065,"Political Science Teachers, Postsecondary","Political Science Teachers, Postsecondary",True
+25-1066,"Psychology Teachers, Postsecondary","Psychology Teachers, Postsecondary",True
+25-1067,"Sociology Teachers, Postsecondary","Sociology Teachers, Postsecondary",True
+25-1071,"Health Specialties Teachers, Postsecondary","Health Specialties Teachers, Postsecondary",True
+25-1072,"Nursing Instructors and Teachers, Postsecondary","Nursing Instructors and Teachers, Postsecondary",True
+25-1081,"Education Teachers, Postsecondary","Education Teachers, Postsecondary",True
+25-1082,"Library Science Teachers, Postsecondary","Library Science Teachers, Postsecondary",True
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary","Criminal Justice and Law Enforcement Teachers, Postsecondary",True
+25-1112,"Law Teachers, Postsecondary","Law Teachers, Postsecondary",True
+25-1113,"Social Work Teachers, Postsecondary","Social Work Teachers, Postsecondary",True
+25-1121,"Art, Drama, and Music Teachers, Postsecondary","Art, Drama, and Music Teachers, Postsecondary",True
+25-1122,"Communications Teachers, Postsecondary","Communications Teachers, Postsecondary",True
+25-1123,"English Language and Literature Teachers, Postsecondary","English Language and Literature Teachers, Postsecondary",True
+25-1124,"Foreign Language and Literature Teachers, Postsecondary","Foreign Language and Literature Teachers, Postsecondary",True
+25-1125,"History Teachers, Postsecondary","History Teachers, Postsecondary",True
+25-1126,"Philosophy and Religion Teachers, Postsecondary","Philosophy and Religion Teachers, Postsecondary",True
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary","Recreation and Fitness Studies Teachers, Postsecondary",True
+25-2011,"Preschool Teachers, Except Special Education","Preschool Teachers, Except Special Education",True
+25-2012,"Kindergarten Teachers, Except Special Education","Kindergarten Teachers, Except Special Education",True
+25-2021,"Elementary School Teachers, Except Special Education","Elementary School Teachers, Except Special Education",True
+25-2051,"Special Education Teachers, Preschool","Special Education Teachers, Preschool",True
+25-2059,"Special Education Teachers, All Other","Special Education Teachers, All Other",True
+25-4011,Archivists,Archivists,True
+25-4012,Curators,Curators,True
+25-4013,Museum Technicians and Conservators,Museum Technicians and Conservators,True
+25-4031,Library Technicians,Library Technicians,True
+25-9031,Instructional Coordinators,Instructional Coordinators,True
+27-1011,Art Directors,Art Directors,True
+27-1012,Craft Artists,Craft Artists,True
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators","Fine Artists, Including Painters, Sculptors, and Illustrators",True
+27-1021,Commercial and Industrial Designers,Commercial and Industrial Designers,True
+27-1022,Fashion Designers,Fashion Designers,True
+27-1023,Floral Designers,Floral Designers,True
+27-1024,Graphic Designers,Graphic Designers,True
+27-1025,Interior Designers,Interior Designers,True
+27-1026,Merchandise Displayers and Window Trimmers,Merchandise Displayers and Window Trimmers,True
+27-1027,Set and Exhibit Designers,Set and Exhibit Designers,True
+27-2011,Actors,Actors,True
+27-2012,Producers and Directors,Producers and Directors,True
+27-2021,Athletes and Sports Competitors,Athletes and Sports Competitors,True
+27-2022,Coaches and Scouts,Coaches and Scouts,True
+27-2023,"Umpires, Referees, and Other Sports Officials","Umpires, Referees, and Other Sports Officials",True
+27-2031,Dancers,Dancers,True
+27-2032,Choreographers,Choreographers,True
+27-2041,Music Directors and Composers,Music Directors and Composers,True
+27-2042,Musicians and Singers,Musicians and Singers,True
+27-3031,Public Relations Specialists,Public Relations Specialists,True
+27-3041,Editors,Editors,True
+27-3042,Technical Writers,Technical Writers,True
+27-3043,Writers and Authors,Writers and Authors,True
+27-3091,Interpreters and Translators,Interpreters and Translators,True
+27-4012,Broadcast Technicians,Broadcast Technicians,True
+27-4014,Sound Engineering Technicians,Sound Engineering Technicians,True
+27-4021,Photographers,Photographers,True
+27-4032,Film and Video Editors,Film and Video Editors,True
+29-1011,Chiropractors,Chiropractors,True
+29-1021,"Dentists, General","Dentists, General",True
+29-1022,Oral and Maxillofacial Surgeons,Oral and Maxillofacial Surgeons,True
+29-1023,Orthodontists,Orthodontists,True
+29-1031,Dietitians and Nutritionists,Dietitians and Nutritionists,True
+29-1041,Optometrists,Optometrists,True
+29-1051,Pharmacists,Pharmacists,True
+29-1071,Physician Assistants,Physician Assistants,True
+29-1081,Podiatrists,Podiatrists,True
+29-1122,Occupational Therapists,Occupational Therapists,True
+29-1123,Physical Therapists,Physical Therapists,True
+29-1124,Radiation Therapists,Radiation Therapists,True
+29-1125,Recreational Therapists,Recreational Therapists,True
+29-1126,Respiratory Therapists,Respiratory Therapists,True
+29-1127,Speech-Language Pathologists,Speech-Language Pathologists,True
+29-1128,Exercise Physiologists,Exercise Physiologists,True
+29-1131,Veterinarians,Veterinarians,True
+29-1141,Registered Nurses,Registered Nurses,True
+29-1151,Nurse Anesthetists,Nurse Anesthetists,True
+29-1161,Nurse Midwives,Nurse Midwives,True
+29-1171,Nurse Practitioners,Nurse Practitioners,True
+29-1181,Audiologists,Audiologists,True
+29-2031,Cardiovascular Technologists and Technicians,Cardiovascular Technologists and Technicians,True
+29-2032,Diagnostic Medical Sonographers,Diagnostic Medical Sonographers,True
+29-2033,Nuclear Medicine Technologists,Nuclear Medicine Technologists,True
+29-2035,Magnetic Resonance Imaging Technologists,Magnetic Resonance Imaging Technologists,True
+29-2051,Dietetic Technicians,Dietetic Technicians,True
+29-2052,Pharmacy Technicians,Pharmacy Technicians,True
+29-2053,Psychiatric Technicians,Psychiatric Technicians,True
+29-2055,Surgical Technologists,Surgical Technologists,True
+29-2056,Veterinary Technologists and Technicians,Veterinary Technologists and Technicians,True
+29-2057,Ophthalmic Medical Technicians,Ophthalmic Medical Technicians,True
+29-2061,Licensed Practical and Licensed Vocational Nurses,Licensed Practical and Licensed Vocational Nurses,True
+29-2081,"Opticians, Dispensing","Opticians, Dispensing",True
+29-2091,Orthotists and Prosthetists,Orthotists and Prosthetists,True
+29-2092,Hearing Aid Specialists,Hearing Aid Specialists,True
+29-9091,Athletic Trainers,Athletic Trainers,True
+29-9092,Genetic Counselors,Genetic Counselors,True
+31-2021,Physical Therapist Assistants,Physical Therapist Assistants,True
+31-2022,Physical Therapist Aides,Physical Therapist Aides,True
+31-9011,Massage Therapists,Massage Therapists,True
+31-9091,Dental Assistants,Dental Assistants,True
+31-9092,Medical Assistants,Medical Assistants,True
+31-9093,Medical Equipment Preparers,Medical Equipment Preparers,True
+31-9094,Medical Transcriptionists,Medical Transcriptionists,True
+31-9095,Pharmacy Aides,Pharmacy Aides,True
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,Veterinary Assistants and Laboratory Animal Caretakers,True
+31-9097,Phlebotomists,Phlebotomists,True
+31-9099,"Healthcare Support Workers, All Other","Healthcare Support Workers, All Other",True
+33-2021,Fire Inspectors and Investigators,Fire Inspectors and Investigators,True
+33-2022,Forest Fire Inspectors and Prevention Specialists,Forest Fire Inspectors and Prevention Specialists,True
+33-3011,Bailiffs,Bailiffs,True
+33-3012,Correctional Officers and Jailers,Correctional Officers and Jailers,True
+33-3021,Detectives and Criminal Investigators,Detectives and Criminal Investigators,True
+33-3031,Fish and Game Wardens,Fish and Game Wardens,True
+33-3041,Parking Enforcement Workers,Parking Enforcement Workers,True
+33-3051,Police and Sheriff's Patrol Officers,Police and Sheriff's Patrol Officers,True
+33-3052,Transit and Railroad Police,Transit and Railroad Police,True
+33-9011,Animal Control Workers,Animal Control Workers,True
+33-9021,Private Detectives and Investigators,Private Detectives and Investigators,True
+33-9032,Security Guards,Security Guards,True
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers","Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",True
+33-9093,Transportation Security Screeners,Transportation Security Screeners,True
+35-1011,Chefs and Head Cooks,Chefs and Head Cooks,True
+35-2011,"Cooks, Fast Food","Cooks, Fast Food",True
+35-2012,"Cooks, Institution and Cafeteria","Cooks, Institution and Cafeteria",True
+35-2013,"Cooks, Private Household","Cooks, Private Household",True
+35-2014,"Cooks, Restaurant","Cooks, Restaurant",True
+35-2015,"Cooks, Short Order","Cooks, Short Order",True
+35-2021,Food Preparation Workers,Food Preparation Workers,True
+35-3011,Bartenders,Bartenders,True
+35-3031,Waiters and Waitresses,Waiters and Waitresses,True
+35-3041,"Food Servers, Nonrestaurant","Food Servers, Nonrestaurant",True
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,Dining Room and Cafeteria Attendants and Bartender Helpers,True
+35-9021,Dishwashers,Dishwashers,True
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop","Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",True
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners","Janitors and Cleaners, Except Maids and Housekeeping Cleaners",True
+37-2012,Maids and Housekeeping Cleaners,Maids and Housekeeping Cleaners,True
+37-2021,Pest Control Workers,Pest Control Workers,True
+37-3011,Landscaping and Groundskeeping Workers,Landscaping and Groundskeeping Workers,True
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation","Pesticide Handlers, Sprayers, and Applicators, Vegetation",True
+37-3013,Tree Trimmers and Pruners,Tree Trimmers and Pruners,True
+39-2011,Animal Trainers,Animal Trainers,True
+39-3021,Motion Picture Projectionists,Motion Picture Projectionists,True
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers","Ushers, Lobby Attendants, and Ticket Takers",True
+39-3091,Amusement and Recreation Attendants,Amusement and Recreation Attendants,True
+39-3092,Costume Attendants,Costume Attendants,True
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants","Locker Room, Coatroom, and Dressing Room Attendants",True
+39-4011,Embalmers,Embalmers,True
+39-4021,Funeral Attendants,Funeral Attendants,True
+39-5011,Barbers,Barbers,True
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists","Hairdressers, Hairstylists, and Cosmetologists",True
+39-5091,"Makeup Artists, Theatrical and Performance","Makeup Artists, Theatrical and Performance",True
+39-5092,Manicurists and Pedicurists,Manicurists and Pedicurists,True
+39-5093,Shampooers,Shampooers,True
+39-6011,Baggage Porters and Bellhops,Baggage Porters and Bellhops,True
+39-6012,Concierges,Concierges,True
+39-9032,Recreation Workers,Recreation Workers,True
+39-9041,Residential Advisors,Residential Advisors,True
+41-2011,Cashiers,Cashiers,True
+41-2021,Counter and Rental Clerks,Counter and Rental Clerks,True
+41-2022,Parts Salespersons,Parts Salespersons,True
+41-2031,Retail Salespersons,Retail Salespersons,True
+41-3011,Advertising Sales Agents,Advertising Sales Agents,True
+41-3021,Insurance Sales Agents,Insurance Sales Agents,True
+41-3031,"Securities, Commodities, and Financial Services Sales Agents","Securities, Commodities, and Financial Services Sales Agents",True
+41-3041,Travel Agents,Travel Agents,True
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",True
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products","Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",True
+41-9011,Demonstrators and Product Promoters,Demonstrators and Product Promoters,True
+41-9012,Models,Models,True
+41-9021,Real Estate Brokers,Real Estate Brokers,True
+41-9022,Real Estate Sales Agents,Real Estate Sales Agents,True
+41-9031,Sales Engineers,Sales Engineers,True
+41-9041,Telemarketers,Telemarketers,True
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",True
+43-2011,"Switchboard Operators, Including Answering Service","Switchboard Operators, Including Answering Service",True
+43-2021,Telephone Operators,Telephone Operators,True
+43-3011,Bill and Account Collectors,Bill and Account Collectors,True
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks","Bookkeeping, Accounting, and Auditing Clerks",True
+43-3051,Payroll and Timekeeping Clerks,Payroll and Timekeeping Clerks,True
+43-3061,Procurement Clerks,Procurement Clerks,True
+43-3071,Tellers,Tellers,True
+43-4011,Brokerage Clerks,Brokerage Clerks,True
+43-4021,Correspondence Clerks,Correspondence Clerks,True
+43-4031,"Court, Municipal, and License Clerks","Court, Municipal, and License Clerks",True
+43-4041,"Credit Authorizers, Checkers, and Clerks","Credit Authorizers, Checkers, and Clerks",True
+43-4051,Customer Service Representatives,Customer Service Representatives,True
+43-4061,"Eligibility Interviewers, Government Programs","Eligibility Interviewers, Government Programs",True
+43-4071,File Clerks,File Clerks,True
+43-4081,"Hotel, Motel, and Resort Desk Clerks","Hotel, Motel, and Resort Desk Clerks",True
+43-4111,"Interviewers, Except Eligibility and Loan","Interviewers, Except Eligibility and Loan",True
+43-4121,"Library Assistants, Clerical","Library Assistants, Clerical",True
+43-4131,Loan Interviewers and Clerks,Loan Interviewers and Clerks,True
+43-4141,New Accounts Clerks,New Accounts Clerks,True
+43-4151,Order Clerks,Order Clerks,True
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping","Human Resources Assistants, Except Payroll and Timekeeping",True
+43-4171,Receptionists and Information Clerks,Receptionists and Information Clerks,True
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,Reservation and Transportation Ticket Agents and Travel Clerks,True
+43-5011,Cargo and Freight Agents,Cargo and Freight Agents,True
+43-5021,Couriers and Messengers,Couriers and Messengers,True
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance","Dispatchers, Except Police, Fire, and Ambulance",True
+43-5041,"Meter Readers, Utilities","Meter Readers, Utilities",True
+43-5051,Postal Service Clerks,Postal Service Clerks,True
+43-5052,Postal Service Mail Carriers,Postal Service Mail Carriers,True
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Postal Service Mail Sorters, Processors, and Processing Machine Operators",True
+43-5061,"Production, Planning, and Expediting Clerks","Production, Planning, and Expediting Clerks",True
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","Weighers, Measurers, Checkers, and Samplers, Recordkeeping",True
+43-9021,Data Entry Keyers,Data Entry Keyers,True
+43-9022,Word Processors and Typists,Word Processors and Typists,True
+43-9031,Desktop Publishers,Desktop Publishers,True
+43-9041,Insurance Claims and Policy Processing Clerks,Insurance Claims and Policy Processing Clerks,True
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service","Mail Clerks and Mail Machine Operators, Except Postal Service",True
+43-9061,"Office Clerks, General","Office Clerks, General",True
+43-9071,"Office Machine Operators, Except Computer","Office Machine Operators, Except Computer",True
+43-9081,Proofreaders and Copy Markers,Proofreaders and Copy Markers,True
+43-9111,Statistical Assistants,Statistical Assistants,True
+45-2011,Agricultural Inspectors,Agricultural Inspectors,True
+45-2021,Animal Breeders,Animal Breeders,True
+45-2041,"Graders and Sorters, Agricultural Products","Graders and Sorters, Agricultural Products",True
+45-2091,Agricultural Equipment Operators,Agricultural Equipment Operators,True
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse","Farmworkers and Laborers, Crop, Nursery, and Greenhouse",True
+45-4011,Forest and Conservation Workers,Forest and Conservation Workers,True
+45-4021,Fallers,Fallers,True
+45-4022,Logging Equipment Operators,Logging Equipment Operators,True
+45-4023,Log Graders and Scalers,Log Graders and Scalers,True
+47-2011,Boilermakers,Boilermakers,True
+47-2021,Brickmasons and Blockmasons,Brickmasons and Blockmasons,True
+47-2022,Stonemasons,Stonemasons,True
+47-2031,Carpenters,Carpenters,True
+47-2041,Carpet Installers,Carpet Installers,True
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles","Floor Layers, Except Carpet, Wood, and Hard Tiles",True
+47-2043,Floor Sanders and Finishers,Floor Sanders and Finishers,True
+47-2051,Cement Masons and Concrete Finishers,Cement Masons and Concrete Finishers,True
+47-2053,Terrazzo Workers and Finishers,Terrazzo Workers and Finishers,True
+47-2061,Construction Laborers,Construction Laborers,True
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators","Paving, Surfacing, and Tamping Equipment Operators",True
+47-2073,Operating Engineers and Other Construction Equipment Operators,Operating Engineers and Other Construction Equipment Operators,True
+47-2081,Drywall and Ceiling Tile Installers,Drywall and Ceiling Tile Installers,True
+47-2082,Tapers,Tapers,True
+47-2111,Electricians,Electricians,True
+47-2121,Glaziers,Glaziers,True
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall","Insulation Workers, Floor, Ceiling, and Wall",True
+47-2132,"Insulation Workers, Mechanical","Insulation Workers, Mechanical",True
+47-2141,"Painters, Construction and Maintenance","Painters, Construction and Maintenance",True
+47-2142,Paperhangers,Paperhangers,True
+47-2151,Pipelayers,Pipelayers,True
+47-2152,"Plumbers, Pipefitters, and Steamfitters","Plumbers, Pipefitters, and Steamfitters",True
+47-2161,Plasterers and Stucco Masons,Plasterers and Stucco Masons,True
+47-2171,Reinforcing Iron and Rebar Workers,Reinforcing Iron and Rebar Workers,True
+47-2181,Roofers,Roofers,True
+47-2211,Sheet Metal Workers,Sheet Metal Workers,True
+47-2221,Structural Iron and Steel Workers,Structural Iron and Steel Workers,True
+47-2231,Solar Photovoltaic Installers,Solar Photovoltaic Installers,True
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters","Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",True
+47-3012,Helpers--Carpenters,Helpers--Carpenters,True
+47-3013,Helpers--Electricians,Helpers--Electricians,True
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons","Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",True
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters","Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",True
+47-3016,Helpers--Roofers,Helpers--Roofers,True
+47-4011,Construction and Building Inspectors,Construction and Building Inspectors,True
+47-4031,Fence Erectors,Fence Erectors,True
+47-4041,Hazardous Materials Removal Workers,Hazardous Materials Removal Workers,True
+47-4051,Highway Maintenance Workers,Highway Maintenance Workers,True
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,Rail-Track Laying and Maintenance Equipment Operators,True
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,Septic Tank Servicers and Sewer Pipe Cleaners,True
+47-5011,"Derrick Operators, Oil and Gas","Derrick Operators, Oil and Gas",True
+47-5012,"Rotary Drill Operators, Oil and Gas","Rotary Drill Operators, Oil and Gas",True
+47-5041,Continuous Mining Machine Operators,Continuous Mining Machine Operators,True
+47-5051,"Rock Splitters, Quarry","Rock Splitters, Quarry",True
+47-5071,"Roustabouts, Oil and Gas","Roustabouts, Oil and Gas",True
+47-5081,Helpers--Extraction Workers,Helpers--Extraction Workers,True
+49-2011,"Computer, Automated Teller, and Office Machine Repairers","Computer, Automated Teller, and Office Machine Repairers",True
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers","Telecommunications Equipment Installers and Repairers, Except Line Installers",True
+49-2091,Avionics Technicians,Avionics Technicians,True
+49-2092,"Electric Motor, Power Tool, and Related Repairers","Electric Motor, Power Tool, and Related Repairers",True
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment","Electrical and Electronics Installers and Repairers, Transportation Equipment",True
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment","Electrical and Electronics Repairers, Commercial and Industrial Equipment",True
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay","Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",True
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles","Electronic Equipment Installers and Repairers, Motor Vehicles",True
+49-2098,Security and Fire Alarm Systems Installers,Security and Fire Alarm Systems Installers,True
+49-3011,Aircraft Mechanics and Service Technicians,Aircraft Mechanics and Service Technicians,True
+49-3021,Automotive Body and Related Repairers,Automotive Body and Related Repairers,True
+49-3022,Automotive Glass Installers and Repairers,Automotive Glass Installers and Repairers,True
+49-3023,Automotive Service Technicians and Mechanics,Automotive Service Technicians and Mechanics,True
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,Bus and Truck Mechanics and Diesel Engine Specialists,True
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines","Mobile Heavy Equipment Mechanics, Except Engines",True
+49-3043,Rail Car Repairers,Rail Car Repairers,True
+49-3052,Motorcycle Mechanics,Motorcycle Mechanics,True
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,Outdoor Power Equipment and Other Small Engine Mechanics,True
+49-3091,Bicycle Repairers,Bicycle Repairers,True
+49-3092,Recreational Vehicle Service Technicians,Recreational Vehicle Service Technicians,True
+49-3093,Tire Repairers and Changers,Tire Repairers and Changers,True
+49-9011,Mechanical Door Repairers,Mechanical Door Repairers,True
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door","Control and Valve Installers and Repairers, Except Mechanical Door",True
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","Heating, Air Conditioning, and Refrigeration Mechanics and Installers",True
+49-9031,Home Appliance Repairers,Home Appliance Repairers,True
+49-9041,Industrial Machinery Mechanics,Industrial Machinery Mechanics,True
+49-9043,"Maintenance Workers, Machinery","Maintenance Workers, Machinery",True
+49-9044,Millwrights,Millwrights,True
+49-9045,"Refractory Materials Repairers, Except Brickmasons","Refractory Materials Repairers, Except Brickmasons",True
+49-9051,Electrical Power-Line Installers and Repairers,Electrical Power-Line Installers and Repairers,True
+49-9052,Telecommunications Line Installers and Repairers,Telecommunications Line Installers and Repairers,True
+49-9061,Camera and Photographic Equipment Repairers,Camera and Photographic Equipment Repairers,True
+49-9062,Medical Equipment Repairers,Medical Equipment Repairers,True
+49-9063,Musical Instrument Repairers and Tuners,Musical Instrument Repairers and Tuners,True
+49-9071,"Maintenance and Repair Workers, General","Maintenance and Repair Workers, General",True
+49-9081,Wind Turbine Service Technicians,Wind Turbine Service Technicians,True
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers","Coin, Vending, and Amusement Machine Servicers and Repairers",True
+49-9092,Commercial Divers,Commercial Divers,True
+49-9094,Locksmiths and Safe Repairers,Locksmiths and Safe Repairers,True
+49-9095,Manufactured Building and Mobile Home Installers,Manufactured Building and Mobile Home Installers,True
+49-9096,Riggers,Riggers,True
+49-9097,Signal and Track Switch Repairers,Signal and Track Switch Repairers,True
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers","Helpers--Installation, Maintenance, and Repair Workers",True
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers","Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",True
+51-2021,"Coil Winders, Tapers, and Finishers","Coil Winders, Tapers, and Finishers",True
+51-2031,Engine and Other Machine Assemblers,Engine and Other Machine Assemblers,True
+51-2041,Structural Metal Fabricators and Fitters,Structural Metal Fabricators and Fitters,True
+51-3011,Bakers,Bakers,True
+51-3021,Butchers and Meat Cutters,Butchers and Meat Cutters,True
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers","Meat, Poultry, and Fish Cutters and Trimmers",True
+51-3023,Slaughterers and Meat Packers,Slaughterers and Meat Packers,True
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders","Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",True
+51-3092,Food Batchmakers,Food Batchmakers,True
+51-3093,Food Cooking Machine Operators and Tenders,Food Cooking Machine Operators and Tenders,True
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic","Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",True
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic","Forging Machine Setters, Operators, and Tenders, Metal and Plastic",True
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic","Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",True
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",True
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",True
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",True
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",True
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic","Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",True
+51-4041,Machinists,Machinists,True
+51-4051,Metal-Refining Furnace Operators and Tenders,Metal-Refining Furnace Operators and Tenders,True
+51-4052,"Pourers and Casters, Metal","Pourers and Casters, Metal",True
+51-4061,"Model Makers, Metal and Plastic","Model Makers, Metal and Plastic",True
+51-4062,"Patternmakers, Metal and Plastic","Patternmakers, Metal and Plastic",True
+51-4071,Foundry Mold and Coremakers,Foundry Mold and Coremakers,True
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic","Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",True
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",True
+51-4111,Tool and Die Makers,Tool and Die Makers,True
+51-4121,"Welders, Cutters, Solderers, and Brazers","Welders, Cutters, Solderers, and Brazers",True
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders","Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",True
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic","Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",True
+51-4194,"Tool Grinders, Filers, and Sharpeners","Tool Grinders, Filers, and Sharpeners",True
+51-5111,Prepress Technicians and Workers,Prepress Technicians and Workers,True
+51-5112,Printing Press Operators,Printing Press Operators,True
+51-5113,Print Binding and Finishing Workers,Print Binding and Finishing Workers,True
+51-6011,Laundry and Dry-Cleaning Workers,Laundry and Dry-Cleaning Workers,True
+51-6021,"Pressers, Textile, Garment, and Related Materials","Pressers, Textile, Garment, and Related Materials",True
+51-6031,Sewing Machine Operators,Sewing Machine Operators,True
+51-6041,Shoe and Leather Workers and Repairers,Shoe and Leather Workers and Repairers,True
+51-6042,Shoe Machine Operators and Tenders,Shoe Machine Operators and Tenders,True
+51-6051,"Sewers, Hand","Sewers, Hand",True
+51-6052,"Tailors, Dressmakers, and Custom Sewers","Tailors, Dressmakers, and Custom Sewers",True
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,Textile Bleaching and Dyeing Machine Operators and Tenders,True
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders","Textile Cutting Machine Setters, Operators, and Tenders",True
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders","Textile Knitting and Weaving Machine Setters, Operators, and Tenders",True
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders","Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",True
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers","Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",True
+51-6092,Fabric and Apparel Patternmakers,Fabric and Apparel Patternmakers,True
+51-6093,Upholsterers,Upholsterers,True
+51-7011,Cabinetmakers and Bench Carpenters,Cabinetmakers and Bench Carpenters,True
+51-7021,Furniture Finishers,Furniture Finishers,True
+51-7031,"Model Makers, Wood","Model Makers, Wood",True
+51-7032,"Patternmakers, Wood","Patternmakers, Wood",True
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood","Sawing Machine Setters, Operators, and Tenders, Wood",True
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing","Woodworking Machine Setters, Operators, and Tenders, Except Sawing",True
+51-8011,Nuclear Power Reactor Operators,Nuclear Power Reactor Operators,True
+51-8012,Power Distributors and Dispatchers,Power Distributors and Dispatchers,True
+51-8013,Power Plant Operators,Power Plant Operators,True
+51-8021,Stationary Engineers and Boiler Operators,Stationary Engineers and Boiler Operators,True
+51-8091,Chemical Plant and System Operators,Chemical Plant and System Operators,True
+51-8092,Gas Plant Operators,Gas Plant Operators,True
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers","Petroleum Pump System Operators, Refinery Operators, and Gaugers",True
+51-8099,"Plant and System Operators, All Other","Plant and System Operators, All Other",True
+51-9011,Chemical Equipment Operators and Tenders,Chemical Equipment Operators and Tenders,True
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders","Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",True
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders","Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",True
+51-9022,"Grinding and Polishing Workers, Hand","Grinding and Polishing Workers, Hand",True
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders","Mixing and Blending Machine Setters, Operators, and Tenders",True
+51-9031,"Cutters and Trimmers, Hand","Cutters and Trimmers, Hand",True
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders","Cutting and Slicing Machine Setters, Operators, and Tenders",True
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders","Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",True
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders","Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",True
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers","Inspectors, Testers, Sorters, Samplers, and Weighers",True
+51-9071,Jewelers and Precious Stone and Metal Workers,Jewelers and Precious Stone and Metal Workers,True
+51-9081,Dental Laboratory Technicians,Dental Laboratory Technicians,True
+51-9082,Medical Appliance Technicians,Medical Appliance Technicians,True
+51-9083,Ophthalmic Laboratory Technicians,Ophthalmic Laboratory Technicians,True
+51-9111,Packaging and Filling Machine Operators and Tenders,Packaging and Filling Machine Operators and Tenders,True
+51-9123,"Painting, Coating, and Decorating Workers","Painting, Coating, and Decorating Workers",True
+51-9151,Photographic Process Workers and Processing Machine Operators,Photographic Process Workers and Processing Machine Operators,True
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders","Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",True
+51-9193,Cooling and Freezing Equipment Operators and Tenders,Cooling and Freezing Equipment Operators and Tenders,True
+51-9194,Etchers and Engravers,Etchers and Engravers,True
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic","Molders, Shapers, and Casters, Except Metal and Plastic",True
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders","Paper Goods Machine Setters, Operators, and Tenders",True
+51-9197,Tire Builders,Tire Builders,True
+51-9198,Helpers--Production Workers,Helpers--Production Workers,True
+53-2011,"Airline Pilots, Copilots, and Flight Engineers","Airline Pilots, Copilots, and Flight Engineers",True
+53-2012,Commercial Pilots,Commercial Pilots,True
+53-2021,Air Traffic Controllers,Air Traffic Controllers,True
+53-2022,Airfield Operations Specialists,Airfield Operations Specialists,True
+53-2031,Flight Attendants,Flight Attendants,True
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","Ambulance Drivers and Attendants, Except Emergency Medical Technicians",True
+53-3031,Driver/Sales Workers,Driver/Sales Workers,True
+53-4011,Locomotive Engineers,Locomotive Engineers,True
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers","Rail Yard Engineers, Dinkey Operators, and Hostlers",True
+53-4031,Railroad Conductors and Yardmasters,Railroad Conductors and Yardmasters,True
+53-4041,Subway and Streetcar Operators,Subway and Streetcar Operators,True
+53-5011,Sailors and Marine Oilers,Sailors and Marine Oilers,True
+53-5021,"Captains, Mates, and Pilots of Water Vessels","Captains, Mates, and Pilots of Water Vessels",True
+53-5022,Motorboat Operators,Motorboat Operators,True
+53-5031,Ship Engineers,Ship Engineers,True
+53-6011,Bridge and Lock Tenders,Bridge and Lock Tenders,True
+53-6041,Traffic Technicians,Traffic Technicians,True
+53-6051,Transportation Inspectors,Transportation Inspectors,True
+53-7011,Conveyor Operators and Tenders,Conveyor Operators and Tenders,True
+53-7021,Crane and Tower Operators,Crane and Tower Operators,True
+53-7031,Dredge Operators,Dredge Operators,True
+53-7041,Hoist and Winch Operators,Hoist and Winch Operators,True
+53-7051,Industrial Truck and Tractor Operators,Industrial Truck and Tractor Operators,True
+53-7061,Cleaners of Vehicles and Equipment,Cleaners of Vehicles and Equipment,True
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand","Laborers and Freight, Stock, and Material Movers, Hand",True
+53-7063,Machine Feeders and Offbearers,Machine Feeders and Offbearers,True
+53-7064,"Packers and Packagers, Hand","Packers and Packagers, Hand",True
+53-7071,Gas Compressor and Gas Pumping Station Operators,Gas Compressor and Gas Pumping Station Operators,True
+53-7072,"Pump Operators, Except Wellhead Pumpers","Pump Operators, Except Wellhead Pumpers",True
+53-7073,Wellhead Pumpers,Wellhead Pumpers,True
+53-7081,Refuse and Recyclable Material Collectors,Refuse and Recyclable Material Collectors,True
+53-7121,"Tank Car, Truck, and Ship Loaders","Tank Car, Truck, and Ship Loaders",True

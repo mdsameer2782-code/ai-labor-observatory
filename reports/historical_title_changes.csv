@@ -1,0 +1,55 @@
+occupation_code,distinct_titles,titles,first_year,last_year,years_observed
+11-9031,2,"Education Administrators, Preschool and Childcare Center/Program | Education and Childcare Administrators, Preschool and Daycare",2014,2025,12
+11-9032,2,"Education Administrators, Elementary and Secondary School | Education Administrators, Kindergarten through Secondary",2014,2025,12
+11-9071,2,Gambling Managers | Gaming Managers,2014,2025,12
+13-2051,2,Financial Analysts | Financial and Investment Analysts,2014,2025,10
+17-2031,2,Bioengineers and Biomedical Engineers | Biomedical Engineers,2014,2025,12
+17-3021,2,Aerospace Engineering and Operations Technicians | Aerospace Engineering and Operations Technologists and Technicians,2014,2025,12
+17-3022,2,Civil Engineering Technicians | Civil Engineering Technologists and Technicians,2014,2025,12
+17-3023,2,Electrical and Electronic Engineering Technologists and Technicians | Electrical and Electronics Engineering Technicians,2014,2025,12
+17-3024,2,Electro-Mechanical Technicians | Electro-Mechanical and Mechatronics Technologists and Technicians,2014,2025,12
+17-3025,2,Environmental Engineering Technicians | Environmental Engineering Technologists and Technicians,2014,2025,12
+17-3026,2,Industrial Engineering Technicians | Industrial Engineering Technologists and Technicians,2014,2025,12
+17-3027,2,Mechanical Engineering Technicians | Mechanical Engineering Technologists and Technicians,2014,2025,12
+17-3029,2,"Engineering Technicians, Except Drafters, All Other | Engineering Technologists and Technicians, Except Drafters, All Other",2014,2025,10
+21-1012,2,"Educational, Guidance, School, and Vocational Counselors | Educational, Guidance, and Career Counselors and Advisors",2014,2025,12
+21-1091,2,Health Education Specialists | Health Educators,2014,2025,12
+25-1192,2,"Family and Consumer Sciences Teachers, Postsecondary | Home Economics Teachers, Postsecondary",2014,2025,12
+25-1194,2,"Career/Technical Education Teachers, Postsecondary | Vocational Education Teachers, Postsecondary",2014,2025,12
+25-3011,2,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors | Adult Basic and Secondary Education and Literacy Teachers and Instructors",2014,2025,12
+25-3021,2,Self-Enrichment Education Teachers | Self-Enrichment Teachers,2014,2025,12
+25-3097,2,"Teachers and Instructors, All Other, Except Substitute Teachers | Tutors and Teachers and Instructors, All Other",2014,2020,7
+25-9021,2,Farm and Home Management Advisors | Farm and Home Management Educators,2014,2025,12
+25-9099,2,"Education, Training, and Library Workers, All Other | Educational Instruction and Library Workers, All Other",2014,2025,12
+27-1014,2,Multimedia Artists and Animators | Special Effects Artists and Animators,2014,2025,12
+27-3011,2,Broadcast Announcers and Radio Disc Jockeys | Radio and Television Announcers,2014,2025,12
+27-4011,2,Audio and Video Equipment Technicians | Audio and Video Technicians,2014,2025,12
+27-4031,2,"Camera Operators, Television, Video, and Film | Camera Operators, Television, Video, and Motion Picture",2014,2025,12
+29-2034,2,Radiologic Technologists | Radiologic Technologists and Technicians,2014,2025,12
+33-1021,2,First-Line Supervisors of Fire Fighting and Prevention Workers | First-Line Supervisors of Firefighting and Prevention Workers,2014,2025,12
+33-9031,2,Gambling Surveillance Officers and Gambling Investigators | Gaming Surveillance Officers and Gaming Investigators,2014,2025,12
+33-9091,2,Crossing Guards | Crossing Guards and Flaggers,2014,2025,12
+39-2021,2,Animal Caretakers | Nonfarm Animal Caretakers,2014,2025,12
+39-3011,2,Gambling Dealers | Gaming Dealers,2014,2025,12
+39-3012,2,Gambling and Sports Book Writers and Runners | Gaming and Sports Book Writers and Runners,2014,2025,12
+39-3019,2,"Gambling Service Workers, All Other | Gaming Service Workers, All Other",2014,2025,12
+39-4031,2,"Morticians, Undertakers, and Funeral Arrangers | Morticians, Undertakers, and Funeral Directors",2014,2025,12
+39-9031,2,Exercise Trainers and Group Fitness Instructors | Fitness Trainers and Aerobics Instructors,2014,2025,12
+41-2012,2,Gambling Change Persons and Booth Cashiers | Gaming Change Persons and Booth Cashiers,2014,2025,12
+43-3041,2,Gambling Cage Workers | Gaming Cage Workers,2014,2025,12
+43-5031,2,"Police, Fire, and Ambulance Dispatchers | Public Safety Telecommunicators",2014,2025,12
+43-5071,2,"Shipping, Receiving, and Inventory Clerks | Shipping, Receiving, and Traffic Clerks",2014,2025,12
+43-6012,2,Legal Secretaries | Legal Secretaries and Administrative Assistants,2014,2025,12
+43-6013,2,Medical Secretaries | Medical Secretaries and Administrative Assistants,2014,2025,12
+47-2044,2,Tile and Marble Setters | Tile and Stone Setters,2014,2025,12
+47-2072,2,Pile Driver Operators | Pile-Driver Operators,2014,2025,12
+47-4021,2,Elevator Installers and Repairers | Elevator and Escalator Installers and Repairers,2014,2025,12
+47-5013,2,"Service Unit Operators, Oil and Gas | Service Unit Operators, Oil, Gas, and Mining",2014,2025,12
+47-5049,2,"Mining Machine Operators, All Other | Underground Mining Machine Operators, All Other",2014,2025,10
+49-2097,2,Audiovisual Equipment Installers and Repairers | Electronic Home Entertainment Equipment Installers and Repairers,2014,2025,12
+49-9064,2,Watch Repairers | Watch and Clock Repairers,2014,2025,12
+51-4193,2,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic | Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",2014,2025,12
+51-9141,2,Semiconductor Processing Technicians | Semiconductor Processors,2014,2025,12
+53-3033,2,Light Truck Drivers | Light Truck or Delivery Services Drivers,2014,2025,12
+53-6021,2,Parking Attendants | Parking Lot Attendants,2014,2025,12
+53-6061,2,"Passenger Attendants | Transportation Attendants, Except Flight Attendants",2014,2025,12

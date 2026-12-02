@@ -1,0 +1,4 @@
+variable,source_file,worksheet,source_column,original_records,excluded_records,retained_records,sha256
+ai_exposure_score,AIOE_DataAppendix.xlsx,Appendix A,AIOE,774,60,714,c123b4c64840aff3568ae6c97256678719b88a74d45b6362dbefb5af34667b95
+language_modeling_exposure_score,Language Modeling AIOE and AIIE.xlsx,LM AIOE,Language Modeling AIOE,774,60,714,ccdd1fb916dfa404914367eafde7c00b7148ea86f18fe616240bc85cf6131c8b
+image_generation_exposure_score,Image Generation AIOE and AIIE.xlsx,IG AIOE,Image Generation AIOE,774,60,714,62c310544a6c1181037484b4c4017443c8d32661a0bdd482967a108aa224f5f7

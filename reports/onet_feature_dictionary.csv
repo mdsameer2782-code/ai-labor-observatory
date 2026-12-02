@@ -1,0 +1,217 @@
+feature,Element ID,Element Name,Scale ID,Scale Name
+skill_2.A.1.a,2.A.1.a,Reading Comprehension,IM,Importance
+skill_2.A.1.b,2.A.1.b,Active Listening,IM,Importance
+skill_2.A.1.c,2.A.1.c,Writing,IM,Importance
+skill_2.A.1.d,2.A.1.d,Speaking,IM,Importance
+skill_2.A.1.e,2.A.1.e,Mathematics,IM,Importance
+skill_2.A.1.f,2.A.1.f,Science,IM,Importance
+skill_2.A.2.a,2.A.2.a,Critical Thinking,IM,Importance
+skill_2.A.2.b,2.A.2.b,Active Learning,IM,Importance
+skill_2.A.2.c,2.A.2.c,Learning Strategies,IM,Importance
+skill_2.A.2.d,2.A.2.d,Monitoring,IM,Importance
+skill_2.B.1.a,2.B.1.a,Social Perceptiveness,IM,Importance
+skill_2.B.1.b,2.B.1.b,Coordination,IM,Importance
+skill_2.B.1.c,2.B.1.c,Persuasion,IM,Importance
+skill_2.B.1.d,2.B.1.d,Negotiation,IM,Importance
+skill_2.B.1.e,2.B.1.e,Instructing,IM,Importance
+skill_2.B.1.f,2.B.1.f,Service Orientation,IM,Importance
+skill_2.B.2.i,2.B.2.i,Complex Problem Solving,IM,Importance
+skill_2.B.3.a,2.B.3.a,Operations Analysis,IM,Importance
+skill_2.B.3.b,2.B.3.b,Technology Design,IM,Importance
+skill_2.B.3.c,2.B.3.c,Equipment Selection,IM,Importance
+skill_2.B.3.d,2.B.3.d,Installation,IM,Importance
+skill_2.B.3.e,2.B.3.e,Programming,IM,Importance
+skill_2.B.3.g,2.B.3.g,Operations Monitoring,IM,Importance
+skill_2.B.3.h,2.B.3.h,Operation and Control,IM,Importance
+skill_2.B.3.j,2.B.3.j,Equipment Maintenance,IM,Importance
+skill_2.B.3.k,2.B.3.k,Troubleshooting,IM,Importance
+skill_2.B.3.l,2.B.3.l,Repairing,IM,Importance
+skill_2.B.3.m,2.B.3.m,Quality Control Analysis,IM,Importance
+skill_2.B.4.e,2.B.4.e,Judgment and Decision Making,IM,Importance
+skill_2.B.4.g,2.B.4.g,Systems Analysis,IM,Importance
+skill_2.B.4.h,2.B.4.h,Systems Evaluation,IM,Importance
+skill_2.B.5.a,2.B.5.a,Time Management,IM,Importance
+skill_2.B.5.b,2.B.5.b,Management of Financial Resources,IM,Importance
+skill_2.B.5.c,2.B.5.c,Management of Material Resources,IM,Importance
+skill_2.B.5.d,2.B.5.d,Management of Personnel Resources,IM,Importance
+ability_1.A.1.a.1,1.A.1.a.1,Oral Comprehension,IM,Importance
+ability_1.A.1.a.2,1.A.1.a.2,Written Comprehension,IM,Importance
+ability_1.A.1.a.3,1.A.1.a.3,Oral Expression,IM,Importance
+ability_1.A.1.a.4,1.A.1.a.4,Written Expression,IM,Importance
+ability_1.A.1.b.1,1.A.1.b.1,Fluency of Ideas,IM,Importance
+ability_1.A.1.b.2,1.A.1.b.2,Originality,IM,Importance
+ability_1.A.1.b.3,1.A.1.b.3,Problem Sensitivity,IM,Importance
+ability_1.A.1.b.4,1.A.1.b.4,Deductive Reasoning,IM,Importance
+ability_1.A.1.b.5,1.A.1.b.5,Inductive Reasoning,IM,Importance
+ability_1.A.1.b.6,1.A.1.b.6,Information Ordering,IM,Importance
+ability_1.A.1.b.7,1.A.1.b.7,Category Flexibility,IM,Importance
+ability_1.A.1.c.1,1.A.1.c.1,Mathematical Reasoning,IM,Importance
+ability_1.A.1.c.2,1.A.1.c.2,Number Facility,IM,Importance
+ability_1.A.1.d.1,1.A.1.d.1,Memorization,IM,Importance
+ability_1.A.1.e.1,1.A.1.e.1,Speed of Closure,IM,Importance
+ability_1.A.1.e.2,1.A.1.e.2,Flexibility of Closure,IM,Importance
+ability_1.A.1.e.3,1.A.1.e.3,Perceptual Speed,IM,Importance
+ability_1.A.1.f.1,1.A.1.f.1,Spatial Orientation,IM,Importance
+ability_1.A.1.f.2,1.A.1.f.2,Visualization,IM,Importance
+ability_1.A.1.g.1,1.A.1.g.1,Selective Attention,IM,Importance
+ability_1.A.1.g.2,1.A.1.g.2,Time Sharing,IM,Importance
+ability_1.A.2.a.1,1.A.2.a.1,Arm-Hand Steadiness,IM,Importance
+ability_1.A.2.a.2,1.A.2.a.2,Manual Dexterity,IM,Importance
+ability_1.A.2.a.3,1.A.2.a.3,Finger Dexterity,IM,Importance
+ability_1.A.2.b.1,1.A.2.b.1,Control Precision,IM,Importance
+ability_1.A.2.b.2,1.A.2.b.2,Multilimb Coordination,IM,Importance
+ability_1.A.2.b.3,1.A.2.b.3,Response Orientation,IM,Importance
+ability_1.A.2.b.4,1.A.2.b.4,Rate Control,IM,Importance
+ability_1.A.2.c.1,1.A.2.c.1,Reaction Time,IM,Importance
+ability_1.A.2.c.2,1.A.2.c.2,Wrist-Finger Speed,IM,Importance
+ability_1.A.2.c.3,1.A.2.c.3,Speed of Limb Movement,IM,Importance
+ability_1.A.3.a.1,1.A.3.a.1,Static Strength,IM,Importance
+ability_1.A.3.a.2,1.A.3.a.2,Explosive Strength,IM,Importance
+ability_1.A.3.a.3,1.A.3.a.3,Dynamic Strength,IM,Importance
+ability_1.A.3.a.4,1.A.3.a.4,Trunk Strength,IM,Importance
+ability_1.A.3.b.1,1.A.3.b.1,Stamina,IM,Importance
+ability_1.A.3.c.1,1.A.3.c.1,Extent Flexibility,IM,Importance
+ability_1.A.3.c.2,1.A.3.c.2,Dynamic Flexibility,IM,Importance
+ability_1.A.3.c.3,1.A.3.c.3,Gross Body Coordination,IM,Importance
+ability_1.A.3.c.4,1.A.3.c.4,Gross Body Equilibrium,IM,Importance
+ability_1.A.4.a.1,1.A.4.a.1,Near Vision,IM,Importance
+ability_1.A.4.a.2,1.A.4.a.2,Far Vision,IM,Importance
+ability_1.A.4.a.3,1.A.4.a.3,Visual Color Discrimination,IM,Importance
+ability_1.A.4.a.4,1.A.4.a.4,Night Vision,IM,Importance
+ability_1.A.4.a.5,1.A.4.a.5,Peripheral Vision,IM,Importance
+ability_1.A.4.a.6,1.A.4.a.6,Depth Perception,IM,Importance
+ability_1.A.4.a.7,1.A.4.a.7,Glare Sensitivity,IM,Importance
+ability_1.A.4.b.1,1.A.4.b.1,Hearing Sensitivity,IM,Importance
+ability_1.A.4.b.2,1.A.4.b.2,Auditory Attention,IM,Importance
+ability_1.A.4.b.3,1.A.4.b.3,Sound Localization,IM,Importance
+ability_1.A.4.b.4,1.A.4.b.4,Speech Recognition,IM,Importance
+ability_1.A.4.b.5,1.A.4.b.5,Speech Clarity,IM,Importance
+knowledge_2.C.1.a,2.C.1.a,Administration and Management,IM,Importance
+knowledge_2.C.1.b,2.C.1.b,Administrative,IM,Importance
+knowledge_2.C.1.c,2.C.1.c,Economics and Accounting,IM,Importance
+knowledge_2.C.1.d,2.C.1.d,Sales and Marketing,IM,Importance
+knowledge_2.C.1.e,2.C.1.e,Customer and Personal Service,IM,Importance
+knowledge_2.C.1.f,2.C.1.f,Personnel and Human Resources,IM,Importance
+knowledge_2.C.2.a,2.C.2.a,Production and Processing,IM,Importance
+knowledge_2.C.2.b,2.C.2.b,Food Production,IM,Importance
+knowledge_2.C.3.a,2.C.3.a,Computers and Electronics,IM,Importance
+knowledge_2.C.3.b,2.C.3.b,Engineering and Technology,IM,Importance
+knowledge_2.C.3.c,2.C.3.c,Design,IM,Importance
+knowledge_2.C.3.d,2.C.3.d,Building and Construction,IM,Importance
+knowledge_2.C.3.e,2.C.3.e,Mechanical,IM,Importance
+knowledge_2.C.4.a,2.C.4.a,Mathematics,IM,Importance
+knowledge_2.C.4.b,2.C.4.b,Physics,IM,Importance
+knowledge_2.C.4.c,2.C.4.c,Chemistry,IM,Importance
+knowledge_2.C.4.d,2.C.4.d,Biology,IM,Importance
+knowledge_2.C.4.e,2.C.4.e,Psychology,IM,Importance
+knowledge_2.C.4.f,2.C.4.f,Sociology and Anthropology,IM,Importance
+knowledge_2.C.4.g,2.C.4.g,Geography,IM,Importance
+knowledge_2.C.5.a,2.C.5.a,Medicine and Dentistry,IM,Importance
+knowledge_2.C.5.b,2.C.5.b,Therapy and Counseling,IM,Importance
+knowledge_2.C.6,2.C.6,Education and Training,IM,Importance
+knowledge_2.C.7.a,2.C.7.a,English Language,IM,Importance
+knowledge_2.C.7.b,2.C.7.b,Foreign Language,IM,Importance
+knowledge_2.C.7.c,2.C.7.c,Fine Arts,IM,Importance
+knowledge_2.C.7.d,2.C.7.d,History and Archeology,IM,Importance
+knowledge_2.C.7.e,2.C.7.e,Philosophy and Theology,IM,Importance
+knowledge_2.C.8.a,2.C.8.a,Public Safety and Security,IM,Importance
+knowledge_2.C.8.b,2.C.8.b,Law and Government,IM,Importance
+knowledge_2.C.9.a,2.C.9.a,Telecommunications,IM,Importance
+knowledge_2.C.9.b,2.C.9.b,Communications and Media,IM,Importance
+knowledge_2.C.10,2.C.10,Transportation,IM,Importance
+activity_4.A.1.a.1,4.A.1.a.1,Getting Information,IM,Importance
+activity_4.A.1.a.2,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",IM,Importance
+activity_4.A.1.b.1,4.A.1.b.1,"Identifying Objects, Actions, and Events",IM,Importance
+activity_4.A.1.b.2,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",IM,Importance
+activity_4.A.1.b.3,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",IM,Importance
+activity_4.A.2.a.1,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",IM,Importance
+activity_4.A.2.a.2,4.A.2.a.2,Processing Information,IM,Importance
+activity_4.A.2.a.3,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,IM,Importance
+activity_4.A.2.a.4,4.A.2.a.4,Analyzing Data or Information,IM,Importance
+activity_4.A.2.b.1,4.A.2.b.1,Making Decisions and Solving Problems,IM,Importance
+activity_4.A.2.b.2,4.A.2.b.2,Thinking Creatively,IM,Importance
+activity_4.A.2.b.3,4.A.2.b.3,Updating and Using Relevant Knowledge,IM,Importance
+activity_4.A.2.b.4,4.A.2.b.4,Developing Objectives and Strategies,IM,Importance
+activity_4.A.2.b.5,4.A.2.b.5,Scheduling Work and Activities,IM,Importance
+activity_4.A.2.b.6,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",IM,Importance
+activity_4.A.3.a.1,4.A.3.a.1,Performing General Physical Activities,IM,Importance
+activity_4.A.3.a.2,4.A.3.a.2,Handling and Moving Objects,IM,Importance
+activity_4.A.3.a.3,4.A.3.a.3,Controlling Machines and Processes,IM,Importance
+activity_4.A.3.a.4,4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",IM,Importance
+activity_4.A.3.b.1,4.A.3.b.1,Working with Computers,IM,Importance
+activity_4.A.3.b.2,4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",IM,Importance
+activity_4.A.3.b.4,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,IM,Importance
+activity_4.A.3.b.5,4.A.3.b.5,Repairing and Maintaining Electronic Equipment,IM,Importance
+activity_4.A.3.b.6,4.A.3.b.6,Documenting/Recording Information,IM,Importance
+activity_4.A.4.a.1,4.A.4.a.1,Interpreting the Meaning of Information for Others,IM,Importance
+activity_4.A.4.a.2,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",IM,Importance
+activity_4.A.4.a.3,4.A.4.a.3,Communicating with People Outside the Organization,IM,Importance
+activity_4.A.4.a.4,4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,IM,Importance
+activity_4.A.4.a.5,4.A.4.a.5,Assisting and Caring for Others,IM,Importance
+activity_4.A.4.a.6,4.A.4.a.6,Selling or Influencing Others,IM,Importance
+activity_4.A.4.a.7,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,IM,Importance
+activity_4.A.4.a.8,4.A.4.a.8,Performing for or Working Directly with the Public,IM,Importance
+activity_4.A.4.b.1,4.A.4.b.1,Coordinating the Work and Activities of Others,IM,Importance
+activity_4.A.4.b.2,4.A.4.b.2,Developing and Building Teams,IM,Importance
+activity_4.A.4.b.3,4.A.4.b.3,Training and Teaching Others,IM,Importance
+activity_4.A.4.b.4,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",IM,Importance
+activity_4.A.4.b.5,4.A.4.b.5,Coaching and Developing Others,IM,Importance
+activity_4.A.4.b.6,4.A.4.b.6,Providing Consultation and Advice to Others,IM,Importance
+activity_4.A.4.c.1,4.A.4.c.1,Performing Administrative Activities,IM,Importance
+activity_4.A.4.c.2,4.A.4.c.2,Staffing Organizational Units,IM,Importance
+activity_4.A.4.c.3,4.A.4.c.3,Monitoring and Controlling Resources,IM,Importance
+context_4.C.1.a.2.c,4.C.1.a.2.c,Public Speaking,CX,Context
+context_4.C.1.a.2.f,4.C.1.a.2.f,Telephone Conversations,CX,Context
+context_4.C.1.a.2.h,4.C.1.a.2.h,E-Mail,CX,Context
+context_4.C.1.a.2.j,4.C.1.a.2.j,Written Letters and Memos,CX,Context
+context_4.C.1.a.2.l,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CX,Context
+context_4.C.1.a.4,4.C.1.a.4,Contact With Others,CX,Context
+context_4.C.1.b.1.e,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CX,Context
+context_4.C.1.b.1.f,4.C.1.b.1.f,Deal With External Customers or the Public in General,CX,Context
+context_4.C.1.b.1.g,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CX,Context
+context_4.C.1.c.1,4.C.1.c.1,Health and Safety of Other Workers,CX,Context
+context_4.C.1.c.2,4.C.1.c.2,Work Outcomes and Results of Other Workers,CX,Context
+context_4.C.1.d.1,4.C.1.d.1,Conflict Situations,CX,Context
+context_4.C.1.d.2,4.C.1.d.2,"Dealing With Unpleasant, Angry, or Discourteous People",CX,Context
+context_4.C.1.d.3,4.C.1.d.3,Dealing with Violent or Physically Aggressive People,CX,Context
+context_4.C.2.a.1.a,4.C.2.a.1.a,"Indoors, Environmentally Controlled",CX,Context
+context_4.C.2.a.1.b,4.C.2.a.1.b,"Indoors, Not Environmentally Controlled",CX,Context
+context_4.C.2.a.1.c,4.C.2.a.1.c,"Outdoors, Exposed to All Weather Conditions",CX,Context
+context_4.C.2.a.1.d,4.C.2.a.1.d,"Outdoors, Under Cover",CX,Context
+context_4.C.2.a.1.e,4.C.2.a.1.e,In an Open Vehicle or Operating Equipment,CX,Context
+context_4.C.2.a.1.f,4.C.2.a.1.f,In an Enclosed Vehicle or Operate Enclosed Equipment,CX,Context
+context_4.C.2.a.3,4.C.2.a.3,Physical Proximity,CX,Context
+context_4.C.2.b.1.a,4.C.2.b.1.a,"Exposed to Sounds, Noise Levels that are Distracting or Uncomfortable",CX,Context
+context_4.C.2.b.1.b,4.C.2.b.1.b,Exposed to Very Hot or Cold Temperatures,CX,Context
+context_4.C.2.b.1.c,4.C.2.b.1.c,Exposed to Extremely Bright or Inadequate Lighting Conditions,CX,Context
+context_4.C.2.b.1.d,4.C.2.b.1.d,Exposed to Contaminants,CX,Context
+context_4.C.2.b.1.e,4.C.2.b.1.e,"Exposed to Cramped Work Space, Awkward Positions",CX,Context
+context_4.C.2.b.1.f,4.C.2.b.1.f,Exposed to Whole Body Vibration,CX,Context
+context_4.C.2.c.1.a,4.C.2.c.1.a,Exposed to Radiation,CX,Context
+context_4.C.2.c.1.b,4.C.2.c.1.b,Exposed to Disease or Infections,CX,Context
+context_4.C.2.c.1.c,4.C.2.c.1.c,Exposed to High Places,CX,Context
+context_4.C.2.c.1.d,4.C.2.c.1.d,Exposed to Hazardous Conditions,CX,Context
+context_4.C.2.c.1.e,4.C.2.c.1.e,Exposed to Hazardous Equipment,CX,Context
+context_4.C.2.c.1.f,4.C.2.c.1.f,"Exposed to Minor Burns, Cuts, Bites, or Stings",CX,Context
+context_4.C.2.d.1.a,4.C.2.d.1.a,Spend Time Sitting,CX,Context
+context_4.C.2.d.1.b,4.C.2.d.1.b,Spend Time Standing,CX,Context
+context_4.C.2.d.1.c,4.C.2.d.1.c,"Spend Time Climbing Ladders, Scaffolds, or Poles",CX,Context
+context_4.C.2.d.1.d,4.C.2.d.1.d,Spend Time Walking or Running,CX,Context
+context_4.C.2.d.1.e,4.C.2.d.1.e,"Spend Time Kneeling, Crouching, Stooping, or Crawling",CX,Context
+context_4.C.2.d.1.f,4.C.2.d.1.f,Spend Time Keeping or Regaining Balance,CX,Context
+context_4.C.2.d.1.g,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",CX,Context
+context_4.C.2.d.1.h,4.C.2.d.1.h,Spend Time Bending or Twisting Your Body,CX,Context
+context_4.C.2.d.1.i,4.C.2.d.1.i,Spend Time Making Repetitive Motions,CX,Context
+context_4.C.2.e.1.d,4.C.2.e.1.d,"Wear Common Protective or Safety Equipment such as Safety Shoes, Glasses, Gloves, Hearing Protection, Hard Hats, or Life Jackets",CX,Context
+context_4.C.2.e.1.e,4.C.2.e.1.e,"Wear Specialized Protective or Safety Equipment such as Breathing Apparatus, Safety Harness, Full Protection Suits, or Radiation Protection",CX,Context
+context_4.C.3.a.1,4.C.3.a.1,Consequence of Error,CX,Context
+context_4.C.3.a.2.a,4.C.3.a.2.a,Impact of Decisions on Co-workers or Company Results,CX,Context
+context_4.C.3.a.2.b,4.C.3.a.2.b,Frequency of Decision Making,CX,Context
+context_4.C.3.a.4,4.C.3.a.4,Freedom to Make Decisions,CX,Context
+context_4.C.3.b.2,4.C.3.b.2,Degree of Automation,CX,Context
+context_4.C.3.b.4,4.C.3.b.4,Importance of Being Exact or Accurate,CX,Context
+context_4.C.3.b.7,4.C.3.b.7,Importance of Repeating Same Tasks,CX,Context
+context_4.C.3.b.8,4.C.3.b.8,"Determine Tasks, Priorities and Goals",CX,Context
+context_4.C.3.c.1,4.C.3.c.1,Level of Competition,CX,Context
+context_4.C.3.d.1,4.C.3.d.1,Time Pressure,CX,Context
+context_4.C.3.d.3,4.C.3.d.3,Pace Determined by Speed of Equipment,CX,Context

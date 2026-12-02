@@ -1,0 +1,14 @@
+source_id,organization,dataset,description,source_url,frequency,geography,status
+S001,BLS,OEWS,Occupational employment and wages,https://www.bls.gov/oes/tables.htm,Annual,United States,Collected and processed: 2014-2025
+S002,BLS,Employment Projections,Occupational employment projections,https://www.bls.gov/emp/,Annual,United States,Blocked: HTTP 403; not collected
+S003,BLS,Historical Projections,Historical employment forecasts,https://www.bls.gov/emp/data/projections-archive.htm,Periodic,United States,Blocked: HTTP 403; not collected
+S004,ONET,Occupational Database,Occupational skills and tasks,https://www.onetcenter.org/database.html,Periodic,United States,Collected and processed: ONET 30.0
+S005,ILO,ILOSTAT,International labor indicators,https://ilostat.ilo.org/data/,Variable,Global,Not collected; World Bank used for context
+S006,OECD,Data Explorer,Economic and labor indicators,https://data-explorer.oecd.org/,Variable,Global,Not collected; World Bank used for context
+S007,FRED,Economic Data,Macroeconomic indicators,https://fred.stlouisfed.org/,Variable,United States,CPI collected separately under S013
+S008,World Bank,World Development Indicators,Global economic indicators,https://data.worldbank.org/,Annual,Global,Collected and processed: 2014-2025; 4 countries
+S009,Stanford,Digital Economy Research,AI and early-career employment research,https://digitaleconomy.stanford.edu/,Variable,Variable,Publication registered; content verification pending
+S010,Felten Raj Seamans,Occupational AI Exposure,General occupational AI exposure scores,https://github.com/AIOE-Data/AIOE,Static,United States,Collected and processed
+S011,Felten Raj Seamans,Generative AI Exposure,Language modeling and image generation exposure,https://github.com/AIOE-Data/AIOE,Static,United States,Collected and processed
+S012,BLS,2010-2018 SOC Crosswalk,Occupational classification mappings,https://www.bls.gov/soc/2018/,Static,United States,Collected and processed
+S013,FRED / BLS,CPIAUCNS,Consumer Price Index for All Urban Consumers,https://fred.stlouisfed.org/series/CPIAUCNS,Monthly,United States,Collected and processed
